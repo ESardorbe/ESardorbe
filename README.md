@@ -9,8 +9,8 @@ Full stack dasturchiman, Urganchdanman. Asosan API, web ilova va Telegram botlar
 | [devfolio](https://github.com/ESardorbe/devfolio) | Dasturchilar uchun portfolio platformasi: ochiq profil, PDF va DOCX eksport | Next.js, NestJS, PostgreSQL |
 | [devonov-suhbat](https://github.com/ESardorbe/devonov-suhbat) ([ochib ko'rish](https://esardorbe.github.io/devonov-suhbat/)) | Muzey ekrani uchun 3D sahifa: Xudoybergan Devonov savollarga ovoz bilan javob beradi | JavaScript, three.js |
 | [mqtt-dars](https://github.com/ESardorbe/mqtt-dars) | MQTT bo'yicha interaktiv dars, ichida haqiqiy broker bor | Node.js, MQTT |
-| [E-Store](https://github.com/ESardorbe/E-Store) | Telefon do'koni uchun REST API | NestJS, MongoDB |
-| [MathBot](https://github.com/ESardorbe/MathBot) | Matematik testlar o'tkazadigan Telegram bot | NestJS, Telegraf, MongoDB |
+| [telefon-dokoni-api](https://github.com/ESardorbe/telefon-dokoni-api) | Telefon do'koni uchun REST API | NestJS, MongoDB |
+| [matematik-test-bot](https://github.com/ESardorbe/matematik-test-bot) | Matematik testlar o'tkazadigan Telegram bot | NestJS, Telegraf, MongoDB |
 
 Dasturlashni o'rganish paytidagi ilk ishlarim: [mashqlar](https://github.com/ESardorbe/mashqlar).
 
