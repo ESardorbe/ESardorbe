@@ -1,35 +1,27 @@
-## Hi there 👋
+# Salom, men Sardorbek
 
-<p align="left">
-  <!-- Languages -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+Full stack dasturchiman, Urganchdanman. Asosan API, web ilova va Telegram botlar yozaman.
 
-  <!-- Backend -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="40" height="40"/>
-  <img src="https://nestjs.com/img/logo-small.svg" alt="NestJS" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" alt="GraphQL" width="40" height="40"/>
-  <img src="https://jwt.io/img/pic_logo.svg" alt="JWT" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" alt="RabbitMQ" width="40" height="40"/>
+## Loyihalarim
 
-  <!-- Databases -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" width="40" height="40"/>
-  <img src="https://avatars.githubusercontent.com/u/17219288?s=200&v=4" alt="Prisma" width="40" height="40"/>
+| Loyiha | Nima qiladi | Texnologiya |
+|---|---|---|
+| [devfolio](https://github.com/ESardorbe/devfolio) | Dasturchilar uchun portfolio platformasi: ochiq profil, PDF va DOCX eksport | Next.js, NestJS, PostgreSQL |
+| [devonov-suhbat](https://github.com/ESardorbe/devonov-suhbat) ([ochib ko'rish](https://esardorbe.github.io/devonov-suhbat/)) | Muzey ekrani uchun 3D sahifa: Xudoybergan Devonov savollarga ovoz bilan javob beradi | JavaScript, three.js |
+| [mqtt-dars](https://github.com/ESardorbe/mqtt-dars) | MQTT bo'yicha interaktiv dars, ichida haqiqiy broker bor | Node.js, MQTT |
+| [E-Store](https://github.com/ESardorbe/E-Store) | Telefon do'koni uchun REST API | NestJS, MongoDB |
+| [MathBot](https://github.com/ESardorbe/MathBot) | Matematik testlar o'tkazadigan Telegram bot | NestJS, Telegraf, MongoDB |
 
-  <!-- Tools -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="Nginx" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"/>
+Dasturlashni o'rganish paytidagi ilk ishlarim: [mashqlar](https://github.com/ESardorbe/mashqlar).
 
-  <!-- Frontend basics -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="40" height="40"/>
-</p>
+## Nimalar bilan ishlayman
+
+- **Backend:** TypeScript, Node.js, NestJS, Express
+- **Frontend:** React, Next.js
+- **Mobil:** Flutter
+- **Baza:** PostgreSQL, MongoDB, Redis
+- **Boshqa:** Docker, GitHub Actions, RabbitMQ
+
+## Aloqa
+
+[Telegram](https://t.me/ESardorbek2210) · [LinkedIn](https://www.linkedin.com/in/sardorbek-egamberdiyev-198a1834b/)
